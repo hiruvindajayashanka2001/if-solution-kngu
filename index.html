@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kngu. — Flower Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="assets/favicon.webp" />
+</head>
+
+<body>
+
+  <!--announcement bar-->
+  <div class="announcement-bar" id="ann-bar">
+    <span>🌸 Free Shipping on Orders Over $60 — Use Code <strong>BLOOM60</strong></span>
+    <button class="close-bar" aria-label="Close">×</button>
+  </div>
+
+  <!-- nav bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <img src="../assets/logo.webp" alt="Kngu logo" class="logo-img" loading="lazy" />
+      <a href="#" class="logo">Kngu<span><b>.</b></span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#">Home</a>
+        <a href="#new-products">Shop</a>
+        <a href="#blog">Blog</a>
+        <div class="dropdown">
+          <a href="#">Pages <i class="fa fa-angle-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#">About Us</a>
+            <a href="#experts">Our Team</a>
+            <a href="#testimonials">Reviews</a>
+          </div>
+        </div>
+        <a href="#footer">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Search"><i class="fa fa-search"></i></button>
+        <button class="icon-btn" aria-label="Account"><i class="fa fa-user"></i></button>
+        <button class="icon-btn" aria-label="Cart">
+          <i class="fa fa-shopping-bag"></i>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- hero section -->
+  <section class="hero" id="hero">
+    <div class="hero-inner container">
+      <div class="hero-content">
+        <p class="hero-eyebrow" id="hero-eyebrow"></p>
+        <h1 id="hero-title"></h1>
+        <p class="hero-desc" id="hero-desc"></p>
+        <a href="#new-products" class="btn btn-primary">Start Shopping</a>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-img" id="hero-img" src="" alt="Hero flower" loading="lazy" />
+      </div>
+    </div>
+    <button class="hero-arrow prev" id="hero-prev" aria-label="Previous"><i class="fa fa-angle-left"></i></button>
+    <button class="hero-arrow next" id="hero-next" aria-label="Next"><i class="fa fa-angle-right"></i></button>
+    <div class="hero-dots" id="hero-dots"></div>
+  </section>
+
+  <!-- features section -->
+  <section class="features-strip">
+    <div class="container features-grid">
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa fa-truck"></i></div>
+        <div><strong>Free Delivery</strong>
+          <p>Free shipping on all orders above $60.</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa fa-globe"></i></div>
+        <div><strong>Online Order</strong>
+          <p>24/7 online ordering, fresh every day.</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa fa-seedling"></i></div>
+        <div><strong>Freshness</strong>
+          <p>Only farm-fresh, premium blooms selected.</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa fa-palette"></i></div>
+        <div><strong>Made by Artisans</strong>
+          <p>Arranged by professional florists with love.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- product section -->
+  <section class="section" id="new-products">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Handpicked for You</p>
+        <h2>New Products</h2>
+        <p class="section-sub">A perfect blend of creativity, energy, communication, happiness and love. Let us arrange
+          a circle for you.</p>
+      </div>
+      <div class="product-grid" id="new-grid"></div>
+    </div>
+  </section>
+
+  <!-- promo banner -->
+  <section class="promo-banner">
+    <div class="container promo-inner">
+      <div class="promo-images">
+        <img src="../assets/flower_01.webp"
+          alt="Yellow flowers" class="promo-img-main" loading="lazy" />
+        <img src="../assets/flower_02.webp"
+          alt="Pink tulips" class="promo-img-sm" loading="lazy" />
+      </div>
+      <div class="promo-text">
+        <p class="section-eyebrow">Special Offer</p>
+        <h2>Surprise Your Valentine! Let us arrange a smile for her.</h2>
+        <p>When flowers are our inspiration, we create lasting memories. Whatever the occasion, we believe in beautiful
+          moments.</p>
+        <ul class="promo-list">
+          <li><i class="fa fa-check-circle"></i> Hand-picked just for you.</li>
+          <li><i class="fa fa-check-circle"></i> Hand-packed just for you.</li>
+          <li><i class="fa fa-check-circle"></i> Hand-posted just for her.</li>
+        </ul>
+        <a href="#new-products" class="btn btn-primary">More Details</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- featured item section -->
+  <section class="section featured-section" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Collection</p>
+        <h2>Featured Items</h2>
+        <p class="section-sub">A perfect blend of creativity, energy, communication, happiness and love. Let us arrange
+          a circle for you.</p>
+        <div class="filter-tabs" id="filter-tabs">
+          <button class="tab active" data-filter="all">All</button>
+          <button class="tab" data-filter="best">Best Seller</button>
+          <button class="tab" data-filter="sale">On Sale</button>
+        </div>
+      </div>
+      <div class="product-grid" id="featured-grid"></div>
+    </div>
+  </section>
+
+<!-- review section -->
+<section class="testimonial-section" id="testimonials">
+
+  <!-- stats bar -->
+  <div class="trust-bar">
+    <div class="container trust-bar-inner">
+      <div class="trust-stat">
+        <span class="trust-num">4.9</span>
+        <div class="trust-detail">
+          <div class="trust-stars">★★★★★</div>
+          <span>Average Rating</span>
+        </div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-stat">
+        <span class="trust-num">500<span class="trust-plus">+</span></span>
+        <div class="trust-detail">
+          <span class="trust-label">Verified Reviews</span>
+          <span>From Happy Customers</span>
+        </div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-stat">
+        <span class="trust-num">98<span class="trust-plus">%</span></span>
+        <div class="trust-detail">
+          <span class="trust-label">Would Recommend</span>
+          <span>To Friends & Family</span>
+        </div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-stat">
+        <span class="trust-num">12k<span class="trust-plus">+</span></span>
+        <div class="trust-detail">
+          <span class="trust-label">Orders Delivered</span>
+          <span>Across the Country</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- slider -->
+  <div class="container testimonial-inner">
+    <div class="quote-mark">"</div>
+    <p class="testimonial-text" id="test-text"></p>
+    <div class="testimonial-author">
+      <img id="test-avatar" src="" alt="Reviewer" loading="lazy" />
+      <div>
+        <strong id="test-name"></strong>
+        <span id="test-role"></span>
+      </div>
+    </div>
+    <div class="testimonial-dots" id="test-dots"></div>
+  </div>
+
+  <button class="hero-arrow prev" id="test-prev" aria-label="Previous"><i class="fa fa-angle-left"></i></button>
+  <button class="hero-arrow next" id="test-next" aria-label="Next"><i class="fa fa-angle-right"></i></button>
+</section>
+
+  <!-- flower experts section -->
+  <section class="section" id="experts">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Meet the Team</p>
+        <h2>Flower Experts</h2>
+        <p class="section-sub">A perfect blend of creativity, energy, communication, happiness and love. Let us arrange
+          a circle for you.</p>
+      </div>
+      <div class="experts-grid" id="experts-grid"></div>
+    </div>
+  </section>
+
+  <!-- blog -->
+  <section class="section" id="blog" style="background: var(--light);">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Latest Stories</p>
+        <h2>From Our Blog</h2>
+        <p class="section-sub">A perfect blend of creativity, energy, communication, happiness and love. Let us arrange
+          a circle for you.</p>
+      </div>
+      <div class="blog-grid" id="blog-grid"></div>
+    </div>
+  </section>
+
+  <!-- new letter -->
+  <section class="newsletter-section">
+    <div class="container newsletter-inner">
+      <div class="newsletter-icon"><i class="fa fa-envelope-open-text"></i></div>
+      <h2>Join The Colorful Bunch!</h2>
+      <p>Subscribe and get 10% off your first order — plus weekly flower inspiration.</p>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" placeholder="Your email address..." required aria-label="Email" />
+        <button type="submit" class="btn btn-white">Subscribe</button>
+      </form>
+      <p class="nl-confirm" id="nl-confirm" style="display:none;">🌸 You're in! Check your inbox.</p>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo logo-light">Kngu<span><b>.</b></span></a>
+        <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Information</h5>
+        <ul>
+          <li><a href="#">Search Terms</a></li>
+          <li><a href="#">Advanced Search</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Store Location</a></li>
+          <li><a href="#">Orders & Returns</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>My Account</h5>
+        <ul>
+          <li><a href="#">My Account</a></li>
+          <li><a href="#">Legal Notice</a></li>
+          <li><a href="#">Sitemap</a></li>
+          <li><a href="#">About Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Help</h5>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Pricing Plans</a></li>
+          <li><a href="#">Track Your Order</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Customer Service</h5>
+        <ul>
+          <li><a href="#">My Account</a></li>
+          <li><a href="#">Discount</a></li>
+          <li><a href="#">Returns & Refunds</a></li>
+          <li><a href="#">Gift Card</a></li>
+          <li><a href="#">Legal Notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2025 Kngu. All Rights Reserved.</p>
+      <div class="payment-icons">
+        <i class="fab fa-cc-visa"></i>
+        <i class="fab fa-cc-mastercard"></i>
+        <i class="fab fa-cc-paypal"></i>
+        <i class="fab fa-cc-amex"></i>
+      </div>
+    </div>
+  </footer>
+
+  <!-- back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa fa-angle-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
